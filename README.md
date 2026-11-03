@@ -171,6 +171,12 @@ the foundations this package operationalizes end-to-end.  Sister package:
 [judgekit](https://github.com/mohammadi-hadi/judgekit), bias probes for LLM
 judges, each with a bootstrap confidence interval.
 
+## Part of evalstack
+
+[evalstack](https://github.com/mohammadi-hadi/evalstack) is the map of these
+eleven evaluation tools: what each one measures, what it found on real data,
+and the two chains that run end to end.
+
 ## Citing
 
 If explainkit is useful in your research, please cite it (see
