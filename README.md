@@ -173,6 +173,19 @@ judges, each with a bootstrap confidence interval.
 
 ## Citing
 
+If explainkit is useful in your research, please cite it (see
+[CITATION.cff](https://github.com/mohammadi-hadi/explainkit/blob/main/CITATION.cff)):
+
+```bibtex
+@software{mohammadi_explainkit,
+  author = {Mohammadi, Hadi},
+  title  = {explainkit: explain the classifier, then test the explanation},
+  url    = {https://github.com/mohammadi-hadi/explainkit},
+  doi    = {10.5281/zenodo.21803833},
+  year   = {2026}
+}
+```
+
 This package operationalizes methods developed across:
 
 ```bibtex
