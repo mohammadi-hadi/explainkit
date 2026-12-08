@@ -233,6 +233,8 @@ This package operationalizes methods developed across:
 }
 ```
 
+Written by [Hadi Mohammadi](https://mohammadi.cv).
+
 ## License
 
 MIT.
